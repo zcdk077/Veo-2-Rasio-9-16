@@ -1,0 +1,5 @@
+{
+  "name": "2 AI Image to Video Generator",
+  "description": "An application that generates a video based on a reference image, a text prompt, a specified aspect ratio, and duration using the Gemini API.",
+  "requestFramePermissions": []
+}
